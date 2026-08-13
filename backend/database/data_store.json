@@ -1,0 +1,248 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Espresso & Hot Coffee",
+      "slug": "coffee",
+      "icon": "Coffee",
+      "description": "Artisanal single-origin brews & rich espresso beverages"
+    },
+    {
+      "id": 2,
+      "name": "Cold Brews & Iced Teas",
+      "slug": "cold-drinks",
+      "icon": "GlassWater",
+      "description": "Chilled iced coffees, cold brews & refreshing teas"
+    },
+    {
+      "id": 3,
+      "name": "Fresh Bakery & Pastries",
+      "slug": "bakery",
+      "icon": "Croissant",
+      "description": "Oven-fresh croissants, muffins, & artisanal pastries"
+    },
+    {
+      "id": 4,
+      "name": "Gourmet Sandwiches",
+      "slug": "sandwiches",
+      "icon": "Utensils",
+      "description": "Fresh toasted paninis & healthy breakfast bagels"
+    }
+  ],
+  "menu_items": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Artisan Vanilla Latte",
+      "description": "Espresso layered with velvety steamed milk and Madagascar vanilla bean syrup.",
+      "price": 480,
+      "image_url": "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "Bestseller,Dairy Free Option",
+      "prep_time_mins": 4
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": "Double Shot Espresso",
+      "description": "Rich, concentrated double espresso shot crafted from Ethiopian beans.",
+      "price": 320,
+      "image_url": "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "Vegan,Gluten-Free",
+      "prep_time_mins": 2
+    },
+    {
+      "id": 3,
+      "category_id": 1,
+      "name": "Caramel Macchiato",
+      "description": "Freshly steamed milk with vanilla, marked with espresso and drizzled with buttery caramel.",
+      "price": 520,
+      "image_url": "https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "Bestseller",
+      "prep_time_mins": 5
+    },
+    {
+      "id": 4,
+      "category_id": 1,
+      "name": "Flat White",
+      "description": "Micro-foamed steamed milk poured over a rich double wristretto espresso shot.",
+      "price": 450,
+      "image_url": "https://images.unsplash.com/photo-1577968897966-3d4325b36b61?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "",
+      "prep_time_mins": 4
+    },
+    {
+      "id": 5,
+      "category_id": 2,
+      "name": "Signature Nitro Cold Brew",
+      "description": "Steeped for 20 hours, infused with nitrogen for a silky sweet texture and creamy head.",
+      "price": 550,
+      "image_url": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "Bestseller,Vegan",
+      "prep_time_mins": 3
+    },
+    {
+      "id": 6,
+      "category_id": 2,
+      "name": "Iced Matcha Green Tea Latte",
+      "description": "Premium Japanese Uji matcha whisked with oat milk and served over ice.",
+      "price": 580,
+      "image_url": "https://images.unsplash.com/photo-1536256263959-770b48d82b0a?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "Vegan,Superfood",
+      "prep_time_mins": 4
+    },
+    {
+      "id": 7,
+      "category_id": 2,
+      "name": "Berry Hibiscus Iced Tea",
+      "description": "Refreshing herbal hibiscus infusion with sweet berry puree and fresh mint.",
+      "price": 420,
+      "image_url": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "Vegan,Gluten-Free",
+      "prep_time_mins": 3
+    },
+    {
+      "id": 8,
+      "category_id": 3,
+      "name": "French Butter Croissant",
+      "description": "Flaky, multi-layered classic croissant baked fresh daily with AOP French butter.",
+      "price": 390,
+      "image_url": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "Bestseller",
+      "prep_time_mins": 2
+    },
+    {
+      "id": 9,
+      "category_id": 3,
+      "name": "Almond Chocolate Pain au Chocolat",
+      "description": "Golden puff pastry filled with Belgian dark chocolate and roasted almond flakes.",
+      "price": 460,
+      "image_url": "https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "",
+      "prep_time_mins": 2
+    },
+    {
+      "id": 10,
+      "category_id": 3,
+      "name": "Wild Blueberry Muffin",
+      "description": "Moist vanilla muffin bursting with fresh wild blueberries and a cinnamon crumble top.",
+      "price": 380,
+      "image_url": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "",
+      "prep_time_mins": 2
+    },
+    {
+      "id": 11,
+      "category_id": 3,
+      "name": "Vegan Avocado Brownie",
+      "description": "Fudgy dark chocolate brownie made naturally with Hass avocado and sea salt.",
+      "price": 420,
+      "image_url": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "Vegan,Gluten-Free",
+      "prep_time_mins": 2
+    },
+    {
+      "id": 12,
+      "category_id": 4,
+      "name": "Smoked Turkey & Avocado Panini",
+      "description": "Smoked turkey breast, sliced avocado, swiss cheese, and pesto mayo on rustic sourdough.",
+      "price": 890,
+      "image_url": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "Bestseller",
+      "prep_time_mins": 8
+    },
+    {
+      "id": 13,
+      "category_id": 4,
+      "name": "Caprese Mozzarella Bagel",
+      "description": "Fresh mozzarella, vine tomatoes, fresh basil, and balsamic reduction on a toasted sesame bagel.",
+      "price": 780,
+      "image_url": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80",
+      "is_available": 1,
+      "dietary_tags": "Vegetarian",
+      "prep_time_mins": 6
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Rahim Uddin",
+      "phone": "+880 1712-345678",
+      "created_at": "2026-08-01T18:44:25.334Z"
+    },
+    {
+      "id": 2,
+      "name": "Tonmoy",
+      "phone": "1234",
+      "created_at": "2026-08-13T16:26:38.249Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 100,
+      "order_number": "#CF-6225",
+      "customer_id": 1,
+      "customer_name": "Rahim Uddin",
+      "customer_phone": "+880 1712-345678",
+      "table_number": "Table 07",
+      "subtotal": 960,
+      "tax": 48,
+      "total_amount": 1008,
+      "status": "Pending",
+      "payment_status": "Paid at Counter",
+      "special_notes": "",
+      "created_at": "2026-08-01T18:44:25.335Z",
+      "updated_at": "2026-08-01T18:44:25.335Z"
+    },
+    {
+      "id": 101,
+      "order_number": "#CF-3650",
+      "customer_id": 2,
+      "customer_name": "Tonmoy",
+      "customer_phone": "1234",
+      "table_number": "Table 01",
+      "subtotal": 480,
+      "tax": 24,
+      "total_amount": 504,
+      "status": "Ready",
+      "payment_status": "Paid at Counter",
+      "special_notes": "",
+      "created_at": "2026-08-13T16:26:38.250Z",
+      "updated_at": "2026-08-13T16:26:50.077Z"
+    }
+  ],
+  "order_items": [
+    {
+      "id": 1,
+      "order_id": 100,
+      "menu_item_id": 1,
+      "item_name": "Artisan Vanilla Latte",
+      "price": 480,
+      "quantity": 2,
+      "customization": "Oat Milk"
+    },
+    {
+      "id": 2,
+      "order_id": 101,
+      "menu_item_id": 1,
+      "item_name": "Artisan Vanilla Latte",
+      "price": 480,
+      "quantity": 1,
+      "customization": ""
+    }
+  ],
+  "nextCustomerId": 3,
+  "nextOrderId": 102,
+  "nextOrderItemId": 3
+}
